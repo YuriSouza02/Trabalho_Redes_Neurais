@@ -1,5 +1,5 @@
 - abra o ollama
-- digite "ollama list" para ver os nomes dos modelos que você tem (Se você não tiver nenhum, baixe)
+- digite "ollama list" no terminal para ver os nomes dos modelos que você tem (Se você não tiver nenhum, baixe)
 - coloque os modelos que você quiser dentro do vetor "MODELOS" em IA.py.
 - Execute: python Setup.py
 - Execute: .\venv\Scripts\python.exe IA.py
