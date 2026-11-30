@@ -1,0 +1,2 @@
+python Setup.py
+.\venv\Scripts\python.exe IA.py
