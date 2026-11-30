@@ -1,0 +1,91 @@
+======================================================================
+RELATÓRIO DE VALORES AUSENTES
+======================================================================
+Período das matrizes : 2012-01-02 a 2026-11-27
+Pregões no calendário: 3704
+Pregões nas matrizes : 3655
+Pregões ausentes     : 49 (1.32%)
+Sequências ausentes  : 37
+Maior sequência      : 6 pregões seguidos
+Média por sequência  : 1.32 pregões
+Maior salto entre colunas consecutivas: 11 dias corridos (até 2012-08-21)
+  (fim de semana normal = 3 dias; feriado prolongado = 4-5 dias)
+
+Motivos: 'sem registro' = Yahoo não tem a linha; 'volume 0' = dia sem
+negociação registrada (removido na limpeza); 'preço inválido' = preço vazio
+ou <= 0. 'perdidos_por_outras' = dias válidos da ação que saíram porque
+faltavam em outra ação.
+
+--- Por ação ---------------------------------------------------------
+       dias_validos  ausentes  %_ausente  sem_registro  volume_zero  preco_invalido  maior_seq        maior_seq_periodo  perdidos_por_outras
+acao                                                                                                                                        
+GGBR4          3668        36       0.97             0           36               0          6  2012-08-13 a 2012-08-20                   13
+ITUB4          3676        28       0.76             0           28               0          4  2012-08-14 a 2012-08-17                   21
+EMBJ3          3680        24       0.65             0           24               0          4  2012-08-03 a 2012-08-08                   25
+LREN3          3683        21       0.57             0           21               0          2  2012-01-16 a 2012-01-17                   28
+PETR4          3684        20       0.54             0           20               0          1  2012-01-17 a 2012-01-17                   29
+VALE3          3687        17       0.46             0           17               0          1  2012-01-17 a 2012-01-17                   32
+BBDC4          3688        16       0.43             0           16               0          1  2012-01-17 a 2012-01-17                   33
+BBAS3          3688        16       0.43             0           16               0          1  2012-01-17 a 2012-01-17                   33
+ABEV3          3689        15       0.40             0           15               0          1  2012-03-19 a 2012-03-19                   34
+WEGE3          3689        15       0.40             0           15               0          1  2012-05-21 a 2012-05-21                   34
+
+--- Tamanho das sequências (pregões seguidos -> quantas vezes) -------
+pregoes
+1    32
+2     2
+3     1
+4     1
+6     1
+
+--- 15 maiores sequências ---------------------------------------------
+  6 pregões (  8 dias corridos)  2012-08-13 a 2012-08-20
+      causa: EMBJ3(volume 0), GGBR4(volume 0), ITUB4(volume 0), PETR4(volume 0)
+  4 pregões (  6 dias corridos)  2012-08-03 a 2012-08-08
+      causa: EMBJ3(volume 0), GGBR4(volume 0), ITUB4(volume 0), LREN3(volume 0)
+  3 pregões (  3 dias corridos)  2012-04-10 a 2012-04-12
+      causa: GGBR4(volume 0), ITUB4(volume 0)
+  2 pregões (  2 dias corridos)  2012-01-16 a 2012-01-17
+      causa: BBAS3(volume 0), BBDC4(volume 0), EMBJ3(volume 0), GGBR4(volume 0), ITUB4(volume 0), LREN3(volume 0), PETR4(volume 0), VALE3(volume 0)
+  2 pregões (  2 dias corridos)  2012-05-15 a 2012-05-16
+      causa: GGBR4(volume 0), ITUB4(volume 0), LREN3(volume 0)
+  1 pregões (  1 dias corridos)  2012-02-13 a 2012-02-13
+      causa: GGBR4(volume 0), ITUB4(volume 0), LREN3(volume 0), PETR4(volume 0)
+  1 pregões (  1 dias corridos)  2012-03-14 a 2012-03-14
+      causa: GGBR4(volume 0)
+  1 pregões (  1 dias corridos)  2012-03-19 a 2012-03-19
+      causa: ABEV3(volume 0), ITUB4(volume 0), LREN3(volume 0), PETR4(volume 0), VALE3(volume 0)
+  1 pregões (  1 dias corridos)  2012-05-21 a 2012-05-21
+      causa: GGBR4(volume 0), ITUB4(volume 0), LREN3(volume 0), PETR4(volume 0), WEGE3(volume 0)
+  1 pregões (  1 dias corridos)  2012-06-05 a 2012-06-05
+      causa: VALE3(volume 0)
+  1 pregões (  1 dias corridos)  2012-06-18 a 2012-06-18
+      causa: GGBR4(volume 0), ITUB4(volume 0), PETR4(volume 0), VALE3(volume 0), WEGE3(volume 0)
+  1 pregões (  1 dias corridos)  2012-07-11 a 2012-07-11
+      causa: GGBR4(volume 0)
+  1 pregões (  1 dias corridos)  2012-07-16 a 2012-07-16
+      causa: EMBJ3(volume 0), GGBR4(volume 0), ITUB4(volume 0), LREN3(volume 0), PETR4(volume 0)
+  1 pregões (  1 dias corridos)  2012-07-18 a 2012-07-18
+      causa: EMBJ3(volume 0)
+  1 pregões (  1 dias corridos)  2012-07-25 a 2012-07-25
+      causa: EMBJ3(volume 0)
+
+--- Por ano ----------------------------------------------------------
+      pregoes  ausentes  %_ausente
+ano                               
+2012      245        30      12.24
+2013      248         3       1.21
+2014      248         0       0.00
+2015      246         0       0.00
+2016      249         0       0.00
+2017      254        10       3.94
+2018      246         1       0.41
+2019      248         0       0.00
+2020      248         0       0.00
+2021      247         0       0.00
+2022      250         2       0.80
+2023      248         1       0.40
+2024      251         1       0.40
+2025      250         1       0.40
+2026      226         0       0.00
+======================================================================

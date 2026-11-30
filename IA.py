@@ -4,6 +4,7 @@ import random
 import time
 import numpy as np
 import requests
+from LerMatriz import carregar_matriz
 
 URL_OLLAMA_CHAT = "http://localhost:11434/api/chat"
 URL_OLLAMA_PS = "http://localhost:11434/api/ps"
@@ -14,20 +15,10 @@ URL_OLLAMA_TAGS = "http://localhost:11434/api/tags"
 # Adicione, remova ou substitua os nomes dos modelos na lista abaixo
 # (use o comando 'ollama list' no terminal para conferir os nomes exatos):
 # ==============================================================================
-MODELOS = ["gemma4:e4b"]
+MODELOS = ["gemma4:e4b", "gpt-oss:latest"]
 # ==============================================================================
 
-ACOES = ["PETR4", "VALE3", "ITUB4", "BBDC4", "WEGE3"]
-MATRIZ_PRECOS = np.array(
-    [
-        [36.10, 36.45, 36.30, 36.80, 37.15, 37.50],
-        [61.20, 60.80, 59.90, 60.10, 59.50, 58.95],
-        [32.00, 32.15, 32.40, 32.35, 32.60, 32.90],
-        [14.10, 14.25, 14.05, 14.30, 14.45, 14.60],
-        [52.40, 52.90, 53.10, 52.80, 53.50, 54.10],
-    ],
-    dtype=float,
-)
+ACOES, MATRIZ_PRECOS = carregar_matriz()
 
 
 def obter_memoria_modelo(modelo: str) -> str:
